@@ -11,8 +11,11 @@ It contains the patches to generate a new file system with all the settings alre
 ## CheckUpdateRepo
 This script checks the updates on <https://github.com/NovasomIndustries?tab=repositories>.
 At this moment this should be run manually.
-## CreatePatch
 ## ModificationsCheck
+This script checks if there are modifications on the file in the <https://github.com/NovasomIndustries?tab=repositories> repository, e.g. changes you did against the official version.
+At this moment this should be run manually.
+## CreatePatch
+This script create the pathes from a reference file system and your own file system. the patches will be stored in the <Patches> directory
 ## SetupFs
 ## SourceMe
 ## SourceMe_4.9.3
