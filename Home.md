@@ -1,4 +1,6 @@
-#___Welcome to the Utils wiki!
+#Welcome to the Utils wiki!
+Hello,
+The Utils directory contains some scripts and the configuration files for the whole NOVAsom_SDK1.0.4
 ## Configurations
 ## Patches
 ## CheckUpdateRepo
