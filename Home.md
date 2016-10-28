@@ -9,7 +9,7 @@ Your configurations can be saved here, so NOVAembed will use them immediately, e
 This is a directory.  
 It contains the patches to generate a new file system with all the settings already applied like the compiler, name of the file system, all the pointers, the vfpu settings and so on.  
 ## CheckUpdateRepo
-This script checks the updates on <https://github.com/NovasomIndustries>.
+This script checks the updates on <https://github.com/NovasomIndustries?tab=repositories>.
 At this moment this should be run manually.
 ## CreatePatch
 ## ModificationsCheck
