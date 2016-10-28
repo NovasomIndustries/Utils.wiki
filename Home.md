@@ -15,8 +15,9 @@ At this moment this should be run manually.
 This script checks if there are modifications on the file in the <https://github.com/NovasomIndustries?tab=repositories> repository, e.g. changes you did against the official version.
 At this moment this should be run manually.
 ## CreatePatch
-This script create the pathes from a reference file system and your own file system. the patches will be stored in the *Patches* directory
+This script create the patches from a reference file system and your own file system. The patches will be stored in the *Patches* directory
 ## SetupFs
+This script create a new file system. It will be called from NOVAembed tool
 ## SourceMe
 ## SourceMe_4.9.3
 ## flashP
