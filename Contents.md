@@ -1,3 +1,4 @@
+![](http://www.novasom.info/public/uploads/2015/06/novasom-logo3.png)
 #Welcome to the Utils wiki!
 Hello,  
 The Utils directory contains some scripts and the configuration files for the whole NOVAsom_SDK1.0.4
