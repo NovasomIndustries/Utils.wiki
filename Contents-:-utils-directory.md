@@ -15,8 +15,8 @@ This script checks the updates on <https://github.com/NovasomIndustries?tab=repo
 At this moment this should be run manually.
 ## LocalModificationsCheck
 This is a script.  
-This script checks if there are modifications on local files against the files in the <https://github.com/NovasomIndustries?tab=repositories> repository, e.g. changes you did against the official version.
-This script interactively checks all the git repos, and if finds a local modification asks for a confirmation and text message.
+This script checks if there are modifications on local files against the files in the <https://github.com/NovasomIndustries?tab=repositories> repository, e.g. changes you did against the official version.  
+This script interactively checks all the git repos, and if finds a local modification asks for a confirmation and text message.  
 This script should be used only from Novasis Ingegneria/Novasom Industries developers, and asks for a password
 ## CreatePatch
 This is a script.  
