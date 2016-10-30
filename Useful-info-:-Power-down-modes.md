@@ -1,4 +1,5 @@
-# Power Down Modes on i.MX6
+![](http://www.novasom.info/public/uploads/2015/06/novasom-logo3.png)
+## Power Down Modes on i.MX6
 First of all set the device that will wake up the system.  
 Not doing so, the system will be recovered only from an hw reset
 
