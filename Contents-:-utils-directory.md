@@ -13,10 +13,11 @@ It contains the patches to generate a new file system with all the settings alre
 This is a script.  
 This script checks the updates on <https://github.com/NovasomIndustries?tab=repositories>.
 At this moment this should be run manually.
-## ModificationsCheck
+## LocalModificationsCheck
 This is a script.  
-This script checks if there are modifications on the file in the <https://github.com/NovasomIndustries?tab=repositories> repository, e.g. changes you did against the official version.
-At this moment this should be run manually.
+This script checks if there are modifications on local files against the files in the <https://github.com/NovasomIndustries?tab=repositories> repository, e.g. changes you did against the official version.
+This script interactively checks all the git repos, and if finds a local modification asks for a confirmation and text message.
+This script should be used only from Novasis Ingegneria/Novasom Industries developers, and asks for a password
 ## CreatePatch
 This is a script.  
 This script create the patches from a reference file system and your own file system. The patches will be stored in the *Patches* directory
