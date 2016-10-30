@@ -33,7 +33,7 @@ This is a script, internal to NOVAembed.
 Writes the uSD with the selected file system for the NOVAsomP
 ## flashP_ExtFs
 This is a script, internal to NOVAembed.  
-Writes the uSD with the selected externale file system for the NOVAsomP
+Writes the uSD with the selected external file system for the NOVAsomP
 ## flashS
 This is a script, internal to NOVAembed.  
 Writes the uSD with the selected file system for the NOVAsomS
